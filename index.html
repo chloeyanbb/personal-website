@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bijun Yan — Designer</title>
+<meta name="description" content="Portfolio of Bijun Yan — mom, solopreneur, former Amazon UX/visual designer, curious about the why behind every human thought.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;800;900&family=Nunito:wght@700;800;900&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,400&display=swap">
+<link rel="stylesheet" href="css/style.css?v=20261204n">
+</head>
+<body>
+
+<!--
+  ============================================================
+  EDIT ME: search for [brackets] to find every placeholder.
+  Replace project cards in #work (incl. data-title/data-desc/
+  data-tags attributes used by the case-study modal), swap the
+  about bio/photo, and update contact links/footer.
+  ============================================================
+-->
+
+<div class="grain"></div>
+
+
+<!-- One navigation: the switch, my name and my son's doodles start in the hero
+     and fold into a slim top bar as you scroll (js/topnav.js). -->
+<div class="page-cover" aria-hidden="true"></div>
+<div class="loader" id="loader">
+  <div class="loader-count" id="loaderCount">0</div>
+</div>
+<header class="tn" id="tn">
+  <div class="tn-bg"></div>
+  <a class="tn-el tn-logo" href="#top" aria-label="Back to top"><img src="assets/hero/logo-by.png" width="640" height="450" alt="" draggable="false"></a>
+  <nav class="tn-links" aria-label="Sections">
+    <div class="tn-el tn-item"><a href="#work"><img class="hx-ico" src="assets/hero/doodle-dino.webp" alt="" draggable="false"><img class="hx-deco" src="assets/hero/heart.webp" alt="" draggable="false"><span>My work</span></a></div>
+    <div class="tn-el tn-item"><a href="#resume"><img class="hx-ico" src="assets/hero/doodle-dragon.webp" alt="" draggable="false"><img class="hx-deco" src="assets/hero/sparkle.webp" alt="" draggable="false"><span>Resume</span></a></div>
+    <div class="tn-el tn-item"><a href="#about"><img class="hx-ico" src="assets/hero/doodle-robot.webp" alt="" draggable="false"><img class="hx-deco" src="assets/hero/marks-yellow.webp" alt="" draggable="false"><span>About</span></a></div>
+    <div class="tn-el tn-item"><a href="#contact"><img class="hx-ico" src="assets/hero/doodle-beans.webp" alt="" draggable="false"><img class="hx-deco" src="assets/hero/clover.webp" alt="" draggable="false"><span>Contact</span></a></div>
+  </nav>
+  <p class="tn-el tn-note" aria-hidden="true"><span>doodles by my son</span><img src="assets/hero/arrow.webp" alt="" draggable="false"></p>
+</header>
+
+<main id="top">
+
+  <!-- Hero v2: sticker scene laid out like the reference (assets/hero/*.webp).
+       Behaviour: js/stickers.js (drag / tap / parallax) + js/screen.js (typing monitor + hello box). -->
+  <section class="hero hero-hx" id="hero">
+    <div class="hx">
+      <div class="hx-stage stk-stage" id="stkStage" data-pops="assets/hero/heart.webp,assets/hero/sparkle.webp,assets/hero/clover.webp,assets/hero/flower.webp">
+        <h1 class="hx-name hx-txt" style="--x:50%;--y:82.42%;--mx:3.00%;--my:1.97%;--fs:205;--mfs:176">Bijun Yan</h1>
+        <p class="hx-speech hx-txt" style="--x:45.90%;--y:30.40%;--mx:64.00%;--my:54.08%;--fs:23;--mfs:40">me vibe<br>coding this<br>website</p>
+        <p class="hx-shiro hx-txt" style="--x:20.50%;--y:68.42%;--mx:4.00%;--my:97.50%;--fs:23;--mfs:38">Shiro says Hi</p>
+        <div class="stk" data-name="flower" style="--x:23.25%;--y:20.21%;--w:3.48%;--mx:39.50%;--my:23.24%;--mw:7.00%;--z:1.2;--i:1"><div class="stk-in"><img src="assets/hero/flower.webp" width="729" height="660" alt="" aria-hidden="true" class="twinkle" draggable="false"></div></div>
+        <div class="stk" data-name="sparkle-l" style="--x:17.57%;--y:67.71%;--w:2.61%;--mx:92.50%;--my:88.03%;--mw:5.50%;--z:1.3;--i:2"><div class="stk-in"><img src="assets/hero/sparkle.webp" width="144" height="187" alt="" aria-hidden="true" class="twinkle" draggable="false"></div></div>
+        <div class="stk" data-name="computer" data-screen style="--x:51.84%;--y:14.06%;--w:25.78%;--mx:41.50%;--my:13.03%;--mw:57.00%;--z:0.35;--i:3"><div class="stk-in"><img src="assets/hero/computer.webp" width="1115" height="1081" alt="Retro computer typing out my work history" class="" draggable="false"></div></div>
+        <div class="stk" data-name="girl" style="--x:25.86%;--y:16.31%;--w:21.86%;--mx:4.00%;--my:31.69%;--mw:48.00%;--z:0.25;--i:4"><div class="stk-in"><img src="assets/hero/girl.webp" width="795" height="1229" alt="Me, coding on my laptop in a pink gaming chair" class="" draggable="false"></div></div>
+        <div class="stk" data-name="heart" style="--x:43.15%;--y:18.29%;--w:3.27%;--mx:2.50%;--my:45.07%;--mw:6.20%;--z:1.2;--i:5"><div class="stk-in"><img src="assets/hero/heart.webp" width="163" height="156" alt="" aria-hidden="true" class="twinkle" draggable="false"></div></div>
+        <div class="stk" data-name="marks-1" style="--x:44.65%;--y:26.75%;--w:1.98%;--mx:58.50%;--my:52.46%;--mw:5.20%;--z:1;--i:6;--rot:-8deg"><div class="stk-in"><img src="assets/hero/marks-yellow.webp" width="170" height="151" alt="" aria-hidden="true" class="wiggle" draggable="false"></div></div>
+        <div class="stk" data-name="marks-2" style="--x:45.17%;--y:37.70%;--w:1.81%;--mx:59.00%;--my:63.73%;--mw:5.20%;--z:1;--i:7;--rot:196deg"><div class="stk-in"><img src="assets/hero/marks-yellow.webp" width="170" height="151" alt="" aria-hidden="true" class="wiggle" draggable="false"></div></div>
+        <div class="stk" data-name="arrow-speech" style="--x:47.20%;--y:37.30%;--w:3.14%;--mx:56.50%;--my:65.85%;--mw:9.50%;--z:1;--i:8"><div class="stk-in"><img src="assets/hero/arrow.webp" width="215" height="205" alt="" aria-hidden="true" class="wiggle" draggable="false"></div></div>
+        <div class="stk" data-name="clover" style="--x:50.28%;--y:79.16%;--w:3.00%;--mx:45.50%;--my:79.58%;--mw:7.20%;--z:1.2;--i:9"><div class="stk-in"><img src="assets/hero/clover.webp" width="247" height="244" alt="" aria-hidden="true" class="twinkle" draggable="false"></div></div>
+        <div class="stk" data-name="books" style="--x:43.20%;--y:78.36%;--w:6.20%;--mx:33.00%;--my:88.03%;--mw:20.00%;--z:0.6;--i:10"><div class="stk-in"><img src="assets/hero/books.webp" width="908" height="590" alt="A stack of books" class="" draggable="false"></div></div>
+        <div class="stk" data-name="dog" style="--x:20.31%;--y:71.26%;--w:12.10%;--mx:1.00%;--my:81.69%;--mw:32.00%;--z:0.6;--i:11"><div class="stk-in"><img src="assets/hero/dog.webp" width="720" height="493" alt="Shiro, my fluffy white dog" class="" draggable="false"></div></div>
+        <div class="stk" data-name="kid" style="--x:54.43%;--y:59.24%;--w:17.38%;--mx:55.50%;--my:71.83%;--mw:44.00%;--z:0.45;--i:12"><div class="stk-in"><img src="assets/hero/kid.webp" width="920" height="802" alt="My 4-year-old son building with blocks" class="" draggable="false"></div></div>
+        <div class="stk" data-name="bubble-4yo" style="--x:66.36%;--y:62.10%;--w:8.03%;--mx:77.00%;--my:66.55%;--mw:21.50%;--z:0.8;--i:13"><div class="stk-in"><img src="assets/hero/bubble-4yo.webp" width="416" height="320" alt="4 y.o." class="wiggle" draggable="false"></div></div>
+      </div>
+
+      <aside class="hx-box" id="hxBox" aria-label="About me">
+        <div class="hx-box-frame">
+          <div class="hx-box-inner">
+            <button class="hx-box-x" id="hxBoxX" type="button" aria-label="Close">✕</button>
+            <p class="hx-box-title">Hi, I'm Bijun</p>
+            <p>A mom, a solopreneur, a former Amazon UX / visual designer, and a curious explorer of the world and the mind.</p>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <section class="work" id="work">
+    <h2 class="work-heading reveal-up">Portfolio</h2>
+
+    <div class="work-grid">
+      <a class="work-card reveal-up" href="projects/project-one.html" style="--hc:#ff8fe8"
+        data-title="[ Project One — Redesigning the checkout flow ]"
+        data-desc="[ A short summary of the problem and outcome — e.g. &quot;Cut checkout drop-off by 23% through a simplified, mobile-first flow.&quot; Replace with your real case study copy. ]"
+        data-tags="[UX Research],[Mobile],[E-commerce]" data-year="2026">
+        <span class="work-visual pg-1"><span class="work-index">01</span></span>
+        <span class="work-title">[ Project One ]</span>
+        <span class="work-desc">[ Redesigning the checkout flow. A short summary of the problem and outcome — e.g. “Cut checkout drop-off by 23% through a simplified, mobile-first flow.” ]</span>
+        <span class="work-made">Made with</span>
+        <span class="work-chip">UX Research, Mobile, E-commerce</span>
+      </a>
+      <a class="work-card reveal-up" href="projects/project-two.html" style="--hc:#ffe45c"
+        data-title="[ Project Two — A design system for scale ]"
+        data-desc="[ e.g. &quot;Built a token-based design system adopted across 6 product teams.&quot; Replace with your real case study copy. ]"
+        data-tags="[Design Systems],[B2B SaaS]" data-year="2025">
+        <span class="work-visual pg-2"><span class="work-index">02</span></span>
+        <span class="work-title">[ Project Two ]</span>
+        <span class="work-desc">[ A design system for scale. e.g. “Built a token-based design system adopted across 6 product teams.” ]</span>
+        <span class="work-made">Made with</span>
+        <span class="work-chip">Design Systems, B2B SaaS</span>
+      </a>
+      <a class="work-card reveal-up" href="projects/project-three.html" style="--hc:#3ed6c6"
+        data-title="[ Project Three — Onboarding that actually converts ]"
+        data-desc="[ e.g. &quot;Reimagined onboarding, lifting activation rate from 48% to 71%.&quot; Replace with your real case study copy. ]"
+        data-tags="[Onboarding],[Growth]" data-year="2025">
+        <span class="work-visual pg-3"><span class="work-index">03</span></span>
+        <span class="work-title">[ Project Three ]</span>
+        <span class="work-desc">[ Onboarding that actually converts. e.g. “Reimagined onboarding, lifting activation rate from 48% to 71%.” ]</span>
+        <span class="work-made">Made with</span>
+        <span class="work-chip">Onboarding, Growth</span>
+      </a>
+      <a class="work-card reveal-up" href="projects/project-four.html" style="--hc:#b9a7ff"
+        data-title="[ Project Four — One-line project summary ]"
+        data-desc="[ e.g. what you did, for whom, and the result. Replace with your real case study copy. ]"
+        data-tags="[Product Design],[Web]" data-year="2024">
+        <span class="work-visual pg-4"><span class="work-index">04</span></span>
+        <span class="work-title">[ Project Four ]</span>
+        <span class="work-desc">[ One-line project summary. e.g. what you did, for whom, and the result. ]</span>
+        <span class="work-made">Made with</span>
+        <span class="work-chip">Product Design, Web</span>
+      </a>
+      <a class="work-card reveal-up" href="projects/project-five.html" style="--hc:#ff9a5c"
+        data-title="[ Project Five — One-line project summary ]"
+        data-desc="[ e.g. what you did, for whom, and the result. Replace with your real case study copy. ]"
+        data-tags="[Visual Design],[Brand]" data-year="2023">
+        <span class="work-visual pg-5"><span class="work-index">05</span></span>
+        <span class="work-title">[ Project Five ]</span>
+        <span class="work-desc">[ One-line project summary. e.g. what you did, for whom, and the result. ]</span>
+        <span class="work-made">Made with</span>
+        <span class="work-chip">Visual Design, Brand</span>
+      </a>
+      <a class="work-card reveal-up" href="projects/project-six.html" style="--hc:#9be38a"
+        data-title="[ Project Six — One-line project summary ]"
+        data-desc="[ e.g. what you did, for whom, and the result. Replace with your real case study copy. ]"
+        data-tags="[Interaction Design],[Prototyping]" data-year="2022">
+        <span class="work-visual pg-6"><span class="work-index">06</span></span>
+        <span class="work-title">[ Project Six ]</span>
+        <span class="work-desc">[ One-line project summary. e.g. what you did, for whom, and the result. ]</span>
+        <span class="work-made">Made with</span>
+        <span class="work-chip">Interaction Design, Prototyping</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="resume" id="resume" aria-labelledby="resumeHeading">
+    <h2 class="work-heading reveal-up" id="resumeHeading">Resume</h2>
+
+    <div class="rs-top">
+      <div class="rs-card rs-profile reveal-up">
+        <p class="rs-kicker">Product Designer · UX Designer · Seattle, WA</p>
+        <p class="rs-lead">UX and product designer with experience across consumer search, enterprise SaaS, entertainment, and independent e-commerce.</p>
+        <p>Designed Bing Search travel and maps experiences, co-created a 0-to-1 interactive advertising product at IMDb, and built a home and lifestyle brand end to end, from research and product development to digital commerce and launch.</p>
+      </div>
+      <div class="rs-card rs-strengths reveal-up">
+        <h3 class="rs-h">Core strengths</h3>
+        <ul class="rs-chips">
+          <li>0-to-1 Product Design</li><li>UX / Interaction Design</li><li>Search &amp; Discovery</li><li>Maps &amp; Location UX</li>
+          <li>Cross-Platform Experiences</li><li>Information Architecture</li><li>Brand &amp; Visual Design</li><li>E-commerce</li><li>Cross-Functional Collaboration</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="rs-section reveal-up">Experience</h3>
+    <ol class="rs-jobs">
+      <li class="rs-job reveal-up" style="--hc:#ffe45c">
+        <p class="rs-when">Feb 2023 – Present</p>
+        <div class="rs-what">
+          <h4>BBYAN <span>Founder &amp; Independent Product / Brand Designer</span></h4>
+          <ul>
+            <li>Owned the end-to-end creation of BBYAN, a design-led home and lifestyle brand focused on European linen textiles and artisan candles, from market and product research to the launch of bbyan.com.</li>
+            <li>Led product concept development, sourcing, supplier and manufacturer coordination, packaging, brand identity, art direction and original product photography.</li>
+            <li>Designed and built the e-commerce site: information architecture, product presentation, storefront content and the shopping experience.</li>
+            <li>Ran the full launch and operations independently, including import/export logistics, customs and tax, marketing and social media.</li>
+          </ul>
+          <a class="rs-more" href="experience/bbyan.html">More about BBYAN →</a>
+        </div>
+      </li>
+      <li class="rs-job reveal-up" style="--hc:#3ed6c6">
+        <p class="rs-when">Oct 2019 – Apr 2020</p>
+        <div class="rs-what">
+          <h4>Microsoft <span>UX Designer (Contract), Bing Search</span></h4>
+          <ul>
+            <li>Designed improvements to Bing Search results for travel discovery, including attraction and restaurant searches.</li>
+            <li>Refined information hierarchy, content presentation and interaction patterns so people can explore places directly from search results.</li>
+            <li>Contributed to map-based results and place-discovery experiences that connect location context with search information.</li>
+          </ul>
+          <a class="rs-more" href="experience/microsoft-bing.html">More about Bing →</a>
+        </div>
+      </li>
+      <li class="rs-job reveal-up" style="--hc:#ff8fe8">
+        <p class="rs-when">Oct 2015 – Nov 2018</p>
+        <div class="rs-what">
+          <h4>Amazon <span>UX Designer II, IMDb Advertising Experiences</span></h4>
+          <ul>
+            <li>Partnered with a product manager to conceptualize and design Raven, a 0-to-1 interactive advertising experience for IMDb Premium Title Pages across desktop and mobile.</li>
+            <li>Designed interaction patterns and immersive, title-specific ad experiences that bring entertainment artwork, motion/video and promotional content into IMDb page layouts.</li>
+            <li>Created multiple premium title page experiences, translating advertiser creative goals into engaging cross-screen products.</li>
+          </ul>
+          <a class="rs-more" href="experience/amazon-imdb.html">More about IMDb →</a>
+        </div>
+      </li>
+      <li class="rs-job reveal-up" style="--hc:#b9a7ff">
+        <p class="rs-when">Jun 2015 – Oct 2015</p>
+        <div class="rs-what">
+          <h4>Marketo <span>UX Design Intern, Marketing Automation</span></h4>
+          <ul>
+            <li>Designed UX concepts for email group management and campaign creation in an enterprise marketing automation platform.</li>
+            <li>Explored information architecture and flows for configuring audiences, organizing email groups and building multi-step campaigns.</li>
+          </ul>
+          <a class="rs-more" href="experience/marketo.html">More about Marketo →</a>
+        </div>
+      </li>
+    </ol>
+
+    <h3 class="rs-section reveal-up">Education</h3>
+    <div class="rs-edu">
+      <div class="rs-card reveal-up">
+        <p class="rs-when">2012 – 2015</p>
+        <h4>Master of Arts</h4>
+        <p>Interaction Design / Motion Media Design<br>Savannah College of Art and Design</p>
+      </div>
+      <div class="rs-card reveal-up">
+        <p class="rs-when">2008 – 2012</p>
+        <h4>Bachelor's Degree</h4>
+        <p>Digital Arts and Animation<br>Communication University of China</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="aboutHeading">
+    <h2 class="work-heading reveal-up" id="aboutHeading">About</h2>
+
+    <div class="ab-top">
+      <figure class="ab-photo reveal-up">
+        <!-- To use your photo: save it as assets/about/me.jpg, then replace the div below with
+             <img class="ab-pic" src="assets/about/me.jpg" alt="Bijun Yan" width="900" height="1125"> -->
+        <div class="ab-pic ab-ph">Your photo here</div>
+        <figcaption>Me (and Shiro, probably just out of frame)</figcaption>
+        <img class="ab-stk ab-stk-heart" src="assets/hero/heart.webp" alt="" draggable="false">
+        <img class="ab-stk ab-stk-spark" src="assets/hero/sparkle.webp" alt="" draggable="false">
+      </figure>
+
+      <div class="ab-intro rs-card reveal-up">
+        <p class="rs-kicker">Hi, I'm Bijun</p>
+        <p class="ab-lead">A mom, a solopreneur, a former Amazon UX / visual designer, and a curious explorer of the world and the mind.</p>
+        <p>I've spent the last ten years designing digital products, from IMDb's first interactive ad experience to travel and maps search at Bing. In 2023 I started BBYAN, my own home and lifestyle brand, and did everything from product research and sourcing to photography and the online store.</p>
+        <p>I love the messy early part of a project, when nobody knows what the thing should be yet. These days most of my ideas get tested by a four-year-old art director and a very opinionated dog.</p>
+      </div>
+    </div>
+
+    <h3 class="rs-section reveal-up">Things I love</h3>
+    <ul class="ab-likes">
+      <li class="ab-like reveal-up" style="--hc:#ffe45c"><img src="assets/hero/dog.webp" alt="" draggable="false"><h4>Walks with Shiro</h4><p>My daily thinking time. Shiro says hi.</p></li>
+      <li class="ab-like reveal-up" style="--hc:#ff8fe8"><img src="assets/hero/doodle-dino.webp" alt="" draggable="false"><h4>Doodling with my son</h4><p>He draws, I colour in. Every doodle on this site is his.</p></li>
+      <li class="ab-like reveal-up" style="--hc:#3ed6c6"><img src="assets/hero/books.webp" alt="" draggable="false"><h4>Reading about the mind</h4><p>Psychology, philosophy, and why people do what they do.</p></li>
+      <li class="ab-like reveal-up" style="--hc:#b9a7ff"><img src="assets/hero/computer.webp" alt="" draggable="false"><h4>Vibe coding</h4><p>Building little things for fun, like this website.</p></li>
+      <li class="ab-like reveal-up" style="--hc:#ff9a5c"><img src="assets/hero/flower.webp" alt="" draggable="false"><h4>Linen, candles &amp; slow living</h4><p>The things that turned into BBYAN.</p></li>
+      <li class="ab-like reveal-up" style="--hc:#9be38a"><img src="assets/hero/clover.webp" alt="" draggable="false"><h4>Exploring new places</h4><p>New cities, new food, new ways of seeing things.</p></li>
+    </ul>
+  </section>
+
+  <section class="process" id="process">
+    <div class="section-label reveal-up"><span>03</span> How I work</div>
+    <div class="process-grid">
+      <div class="process-step reveal-up">
+        <div class="process-num">01</div>
+        <h4>Discover</h4>
+        <p>[ Stakeholder interviews, user research and framing the real problem before touching pixels. ]</p>
+      </div>
+      <div class="process-step reveal-up">
+        <div class="process-num">02</div>
+        <h4>Define</h4>
+        <p>[ Turning research into flows, IA and a clear point of view on what we're building. ]</p>
+      </div>
+      <div class="process-step reveal-up">
+        <div class="process-num">03</div>
+        <h4>Design</h4>
+        <p>[ Wireframes to high-fidelity UI, prototyped and tested with real users along the way. ]</p>
+      </div>
+      <div class="process-step reveal-up">
+        <div class="process-num">04</div>
+        <h4>Deliver</h4>
+        <p>[ Partnering with engineering through build, QA and the small details that make it feel right. ]</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="section-label reveal-up"><span>04</span> Contact</div>
+    <h2 class="contact-title reveal-up">Let's build<br>something great.</h2>
+    <a href="mailto:you@example.com" class="contact-email magnetic reveal-up">you@example.com</a>
+    <div class="contact-links reveal-up">
+      <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="#" target="_blank" rel="noopener">Dribbble</a>
+      <a href="#" target="_blank" rel="noopener">Resume (PDF)</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span class="footer-brand"><span class="footer-dot">🙂</span> Bijun Yan © 2026</span>
+    <a href="#top" class="footer-top magnetic">Back to top ↑</a>
+  </footer>
+
+</main>
+
+<div class="project-modal" id="projectModal" aria-hidden="true">
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <div class="modal-panel">
+    <button class="modal-close magnetic" id="modalClose" type="button">Close <span>✕</span></button>
+    <div class="modal-inner">
+      <div class="modal-visual" id="modalVisual"></div>
+      <div class="modal-info">
+        <p class="modal-eyebrow" id="modalYear">2026</p>
+        <h3 id="modalTitle">Project title</h3>
+        <p id="modalDesc">Project description.</p>
+        <div class="modal-tags" id="modalTags"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js?v=20261204n"></script>
+<script src="js/stickers.js?v=20261204n" defer></script>
+<script src="js/screen.js?v=20261204n" defer></script>
+<script src="js/topnav.js?v=20261204n" defer></script>
+</body>
+</html>

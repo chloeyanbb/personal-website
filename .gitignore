@@ -1,0 +1,13 @@
+.DS_Store
+.claude/
+__pycache__/
+
+# Local drafts and old versions (kept on disk, not published)
+tools/
+preview-*.html
+assets/hero-sizes.json
+assets/laptop-held.svg
+assets/laptop-iso.svg
+assets/me-2d.webp
+assets/me-bubble-original.webp
+assets/stickers-preview.png
