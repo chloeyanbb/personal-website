@@ -257,8 +257,10 @@ section{position:relative;padding:160px 8vw;}
 }
 .contact-email:hover{color:var(--accent-1);border-color:var(--accent-1);}
 .contact-links{position:relative;z-index:1;display:flex;gap:36px;justify-content:center;flex-wrap:wrap;}
-.contact-links a{font-size:14px;color:var(--text-dim);transition:color .3s;}
-.contact-links a:hover{color:var(--text);}
+.contact-links a{position:relative;font-size:14px;color:var(--text-dim);transition:color .3s;}
+.contact-links a::after{content:'';position:absolute;left:0;bottom:-4px;width:0;height:1px;background:var(--accent-1);transition:width .3s var(--ease);}
+.contact-links a:hover,.contact-links a:focus-visible{color:var(--accent-1);}
+.contact-links a:hover::after,.contact-links a:focus-visible::after{width:100%;}
 
 /* footer */
 .footer{
