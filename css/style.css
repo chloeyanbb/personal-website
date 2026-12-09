@@ -761,7 +761,7 @@ body:has(.hero.scene-only) .nav:not(.scrolled) .nav-burger span{background:#fff;
 .hx-name{font-family:'Inter',system-ui,sans-serif;font-weight:900;text-transform:uppercase;white-space:nowrap;
   line-height:.86;letter-spacing:-.04em;color:#0b0b0b;animation:hxNameIn 1s cubic-bezier(.2,1,.3,1) .55s both;}
 @keyframes hxNameIn{from{opacity:0;transform:translateY(.25em);clip-path:inset(0 0 100% 0);}to{clip-path:inset(-10% -5% -10% -5%);}}
-.hx-speech,.hx-shiro{font-family:'Fredoka','Nunito',system-ui,sans-serif;font-weight:600;line-height:1.12;color:#3b3b3b;
+.hx-speech,.hx-shiro{font-family:'Shantell Sans','Fredoka','Nunito',system-ui,sans-serif;font-style:italic;font-weight:700;font-variation-settings:'INFM' 60;line-height:1.12;color:#3b3b3b;
   animation:hxFade .8s ease 1.4s both;}
 @keyframes hxFade{from{opacity:0;transform:translateY(8px);}}
 
