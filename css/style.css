@@ -250,7 +250,7 @@ section{position:relative;padding:160px 8vw;}
 .contact{text-align:center;padding-bottom:140px;}
 .contact .section-label{justify-content:center;}
 .contact .section-label::after{display:none;}
-.contact-title{font-size:clamp(40px,8vw,104px);line-height:.95;margin-bottom:48px;position:relative;z-index:1;text-transform:uppercase;}
+.contact-title{font-size:clamp(28px,5vw,64px);line-height:.95;margin-bottom:48px;position:relative;z-index:1;text-transform:uppercase;}
 .contact-email{
   position:relative;z-index:1;display:inline-block;font-family:var(--font-display);font-weight:700;font-size:clamp(22px,3.5vw,34px);
   padding-bottom:8px;border-bottom:1px solid var(--border-strong);margin-bottom:40px;transition:border-color .3s,color .3s;
