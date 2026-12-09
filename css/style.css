@@ -731,7 +731,7 @@ body:has(.hero.scene-only) .nav:not(.scrolled) .nav-burger span{background:#fff;
   100%{opacity:0;transform:translate(calc(var(--sx) + var(--tx)),calc(var(--sy) + var(--ty))) scale(1) rotate(var(--tr));}}
 
 /* bubbles from the ♥ in my name */
-.bubble{background:linear-gradient(135deg,#ffb3cf,#c6b6ff);border:2px solid #fff;
+.bubble{background:linear-gradient(135deg,#ffb3cf,#c6b6ff);border:1px solid #fff;
   box-shadow:0 0 0 1px var(--ink,#2b2233);}
 
 @media (max-width:860px){
@@ -1047,7 +1047,7 @@ input,textarea,[contenteditable]{cursor:text;}
 .ab-photo{position:relative;margin:0;justify-self:center;width:min(100%,420px);rotate:-2.5deg;
   background:#fff;border:1px solid #0b0b0b;padding:14px 14px 0;box-shadow:6.4px 6.4px 0 #0b0b0b;}
 .ab-pic{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;}
-.ab-ph{display:grid;place-items:center;background:color-mix(in srgb,#ff8fe8 22%,#fff);border:1.5px dashed #c9c9c9;
+.ab-ph{display:grid;place-items:center;background:color-mix(in srgb,#ff8fe8 22%,#fff);border:1px dashed #c9c9c9;
   font:500 14px/1.4 'Inter',system-ui,sans-serif;color:#8a8a8a;}
 .ab-photo figcaption{padding:14px 4px 18px;text-align:center;
   font-family:'Fredoka','Nunito',system-ui,sans-serif;font-weight:600;font-size:17px;color:#3b3b3b;}

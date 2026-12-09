@@ -23,7 +23,7 @@ body.xp{cursor:var(--hand-cursor);color:#0b0b0b;}
 .xp-card ul{margin:0;padding-left:1.1em;}
 .xp-chip{display:inline-block;background:#0b0b0b;color:#fff;padding:7px 11px;font-size:13px !important;}
 .xp-next{margin-top:56px;text-align:right;}
-.xp-next a{font:900 clamp(20px,2.6vw,30px)/1 'Inter',sans-serif;text-transform:uppercase;border-bottom:4px solid #ff8fb3;}
+.xp-next a{font:900 clamp(20px,2.6vw,30px)/1 'Inter',sans-serif;text-transform:uppercase;border-bottom:1px solid #ff8fb3;}
 @media (max-width:760px){
   .xp-grid{grid-template-columns:minmax(0,1fr);}
   .xp-home span{display:none;}
