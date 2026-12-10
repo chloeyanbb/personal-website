@@ -1126,3 +1126,8 @@ input,textarea,[contenteditable]{cursor:text;}
   .hx-box-inner{font-size:clamp(12px,1cqw,19px);padding:2.1cqw 1.4cqw 1.6cqw;}
   .hx-box-x{font-size:1.3em;}
 }
+@media (min-width:861px){
+  .hx-box{width:16.5%;min-width:220px;}
+  .hx-box-frame{aspect-ratio:1/1;display:flex;}
+  .hx-box-inner{flex:1;display:flex;flex-direction:column;justify-content:center;}
+}
