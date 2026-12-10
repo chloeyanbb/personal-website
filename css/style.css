@@ -1119,3 +1119,10 @@ input,textarea,[contenteditable]{cursor:text;}
 .ab-intro-body p+p{margin-top:14px;}
 @media (max-width:860px){.ab-intro{grid-template-columns:minmax(0,1fr);}.ab-show{height:clamp(260px,70vw,520px);}}
 @media (prefers-reduced-motion:reduce){.ab-slide,.ab-slide-img{transition:none;}.ab-slide-img{transform:none;}}
+
+/* hello box: bigger on desktop */
+@media (min-width:861px){
+  .hx-box{width:15%;min-width:200px;}
+  .hx-box-inner{font-size:clamp(12px,1cqw,19px);padding:2.1cqw 1.4cqw 1.6cqw;}
+  .hx-box-x{font-size:1.3em;}
+}
