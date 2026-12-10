@@ -18,6 +18,20 @@ if (!location.hash) window.scrollTo(0, 0);
       loader.style.setProperty('--drive', Math.max(3, (innerWidth + carW) / SPEED) + 's');
     };
     setDrive();
+    // put the road on the line under "BIJUN YAN" (the bottom edge of the hero stage), so it lines up as the loader fades
+    const placeRoad = () => {
+      const stage = document.getElementById('stkStage');
+      const path = loader.querySelector('.ld-road path');
+      if (!stage || !path || location.hash) return;          // deep links skip the hero; keep the road centered
+      loader.style.setProperty('--ld-shift', '0px');
+      const target = stage.getBoundingClientRect().bottom;
+      const pr = path.getBoundingClientRect();
+      const line = pr.top + pr.height / 2;
+      const y = Math.min(Math.max(target, innerHeight * 0.35), innerHeight - 70);   // keep it on screen
+      loader.style.setProperty('--ld-shift', Math.round(y - line) + 'px');
+    };
+    placeRoad();
+    addEventListener('resize', () => { setDrive(); placeRoad(); });
     const t0 = performance.now();
     const MIN_SHOW = 900;                                       // don't just flash on a fast connection
     let shown = 0, finished = false;

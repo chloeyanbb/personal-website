@@ -65,6 +65,7 @@ section{position:relative;padding:160px 8vw;}
 @media (max-width:860px){.loader{background-size:14px 14px;}}
 /* loading: the little car drives along a hand-drawn road as the count goes up (js/main.js sets --p 0..1) */
 .ld-scene{--carw:clamp(72px,12vw,112px);width:100vw;overflow:hidden;}
+.ld-scene,.loader-count{transform:translateY(var(--ld-shift,0px));}
 .ld-track{position:relative;height:calc(var(--carw) * .675);}
 .ld-car{position:absolute;left:calc(-1 * var(--carw));bottom:-7px;width:var(--carw);height:auto;transform-origin:50% 100%;
   animation:ldDrive var(--drive,6s) linear infinite,ldBob .32s ease-in-out infinite alternate;}
