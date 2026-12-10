@@ -66,12 +66,13 @@ section{position:relative;padding:160px 8vw;}
 /* loading: the little car drives along a hand-drawn road as the count goes up (js/main.js sets --p 0..1) */
 .ld-scene{--carw:clamp(72px,12vw,112px);width:100vw;overflow:hidden;}
 .ld-track{position:relative;height:calc(var(--carw) * .675);}
-.ld-car{position:absolute;left:calc(var(--p,0) * (100% + var(--carw)) - var(--carw));bottom:-7px;width:var(--carw);height:auto;
-  transition:left .3s linear;animation:ldBob .32s ease-in-out infinite alternate;transform-origin:50% 100%;}
+.ld-car{position:absolute;left:calc(-1 * var(--carw));bottom:-7px;width:var(--carw);height:auto;transform-origin:50% 100%;
+  animation:ldDrive var(--drive,6s) linear infinite,ldBob .32s ease-in-out infinite alternate;}
+@keyframes ldDrive{from{left:calc(-1 * var(--carw));}to{left:100%;}}
 @keyframes ldBob{from{transform:translateY(0) rotate(0);}to{transform:translateY(-2px) rotate(-1.2deg);}}
 .ld-road{display:block;width:100%;height:14px;overflow:visible;}
-.ld-road path{fill:none;stroke:#1f1f1f;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;}
-@media (prefers-reduced-motion:reduce){.ld-car{animation:none;transition:none;}}
+.ld-road path{fill:none;stroke:#1f1f1f;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;}
+@media (prefers-reduced-motion:reduce){.ld-car{animation:none;left:calc(50% - var(--carw) / 2);}}
 .loader-count{font-family:var(--font-display);font-weight:700;font-size:14px;letter-spacing:.3em;color:var(--text-dim);}
 
 /* nav */

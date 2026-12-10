@@ -9,18 +9,44 @@ if (!location.hash) window.scrollTo(0, 0);
   const loader = document.getElementById('loader');
   const loaderCount = document.getElementById('loaderCount');
   if (loader && loaderCount) {
-    let n = 0;
-    const step = () => {
-      n += Math.ceil(Math.random() * 18);
-      if (n >= 100) n = 100;
-      loaderCount.textContent = n + '%';
-      loader.style.setProperty('--p', n / 100);            // drives the car along the road
-      if (n < 100) requestAnimationFrame(() => setTimeout(step, 70));
-      else setTimeout(() => {                                 // at 100% the car has just left the right edge
-        loader.classList.add('done'); document.documentElement.classList.add('is-loaded');
-      }, 400);
+    // The car drives across at a steady pace (CSS), looping if loading takes a while.
+    // The count follows the real image loading; once the page has loaded the screen fades out,
+    // wherever the car is on the road.
+    const SPEED = 240;                                          // px per second
+    const setDrive = () => {
+      const carW = loader.querySelector('.ld-car')?.offsetWidth || 100;
+      loader.style.setProperty('--drive', Math.max(3, (innerWidth + carW) / SPEED) + 's');
     };
-    step();
+    setDrive();
+    const t0 = performance.now();
+    const MIN_SHOW = 900;                                       // don't just flash on a fast connection
+    let shown = 0, finished = false;
+    const imgs = [...document.images];
+    const progress = () => {
+      if (!imgs.length) return 0.9;
+      return imgs.filter(im => im.complete).length / imgs.length;
+    };
+    const tick = () => {
+      if (finished) return;
+      const target = Math.min(99, Math.round(progress() * 99));
+      if (shown < target) shown += Math.max(1, Math.round((target - shown) / 4));
+      loaderCount.textContent = shown + '%';
+      setTimeout(tick, 60);
+    };
+    tick();
+    const finish = () => {
+      if (finished) return;
+      finished = true;
+      loaderCount.textContent = '100%';
+      const wait = Math.max(0, MIN_SHOW - (performance.now() - t0));
+      setTimeout(() => {
+        loader.classList.add('done');
+        document.documentElement.classList.add('is-loaded');
+      }, wait + 120);
+    };
+    if (document.readyState === 'complete') finish();
+    else addEventListener('load', finish, { once: true });
+    setTimeout(finish, 8000);                                   // never get stuck on a slow image
   } else {
     document.documentElement.classList.add('is-loaded');
   }
