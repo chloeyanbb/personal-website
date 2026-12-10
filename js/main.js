@@ -12,10 +12,10 @@ if (!location.hash) window.scrollTo(0, 0);
     // The car drives across at a steady pace (CSS), looping if loading takes a while.
     // The count follows the real image loading; once the page has loaded the screen fades out,
     // wherever the car is on the road.
-    const SPEED = 240;                                          // px per second
+    const SPEED = 420;                                          // px per second
     const setDrive = () => {
       const carW = loader.querySelector('.ld-car')?.offsetWidth || 100;
-      loader.style.setProperty('--drive', Math.max(3, (innerWidth + carW) / SPEED) + 's');
+      loader.style.setProperty('--drive', Math.max(1.5, (innerWidth + carW) / SPEED) + 's');
     };
     setDrive();
     // put the road on the line under "BIJUN YAN" (the bottom edge of the hero stage), so it lines up as the loader fades
