@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;800;900&family=Nunito:wght@700;800;900&family=Fredoka:wght@500;600&family=Shantell+Sans:ital,wght,INFM@1,700,60&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,400&display=swap">
-<link rel="stylesheet" href="css/style.css?v=20261210k">
+<link rel="stylesheet" href="css/style.css?v=20261210l">
 </head>
 <body>
 
@@ -242,19 +242,29 @@
   <section class="about" id="about" aria-labelledby="aboutHeading">
     <h2 class="work-heading reveal-up" id="aboutHeading">About</h2>
 
-    <div class="ab-top">
-      <figure class="ab-photo reveal-up">
-        <!-- To use your photo: save it as assets/about/me.jpg, then replace the div below with
-             <img class="ab-pic" src="assets/about/me.jpg" alt="Bijun Yan" width="900" height="1125"> -->
-        <div class="ab-pic ab-ph">Your photo here</div>
-        <figcaption>Me (and Shiro, probably just out of frame)</figcaption>
-        <img class="ab-stk ab-stk-heart" src="assets/hero/heart.webp" alt="" draggable="false">
-        <img class="ab-stk ab-stk-spark" src="assets/hero/sparkle.webp" alt="" draggable="false">
-      </figure>
+    <div class="ab-show reveal-up" id="abShow" role="region" aria-roledescription="carousel" aria-label="Photography">
+      <!-- To add photos: put them in assets/photos/ and replace each placeholder div with
+           <img class="ab-slide-img" src="assets/photos/01.jpg" alt="Short description" loading="lazy">
+           Add or remove <li> slides freely; dots are built to match. -->
+      <ul class="ab-slides">
+        <li class="ab-slide is-on"><div class="ab-slide-img ab-slide-ph" style="--pc:#ffe45c">Photo 1</div></li>
+        <li class="ab-slide"><div class="ab-slide-img ab-slide-ph" style="--pc:#ff8fe8">Photo 2</div></li>
+        <li class="ab-slide"><div class="ab-slide-img ab-slide-ph" style="--pc:#3ed6c6">Photo 3</div></li>
+        <li class="ab-slide"><div class="ab-slide-img ab-slide-ph" style="--pc:#b9a7ff">Photo 4</div></li>
+        <li class="ab-slide"><div class="ab-slide-img ab-slide-ph" style="--pc:#ff9a5c">Photo 5</div></li>
+        <li class="ab-slide"><div class="ab-slide-img ab-slide-ph" style="--pc:#9be38a">Photo 6</div></li>
+      </ul>
+      <button class="ab-nav ab-prev" aria-label="Previous photo">&#8592;</button>
+      <button class="ab-nav ab-next" aria-label="Next photo">&#8594;</button>
+      <div class="ab-dots"><button class="ab-dot is-on" aria-label="Photo 1"></button><button class="ab-dot" aria-label="Photo 2"></button><button class="ab-dot" aria-label="Photo 3"></button><button class="ab-dot" aria-label="Photo 4"></button><button class="ab-dot" aria-label="Photo 5"></button><button class="ab-dot" aria-label="Photo 6"></button></div>
+    </div>
 
-      <div class="ab-intro rs-card reveal-up">
+    <div class="ab-intro reveal-up">
+      <div class="ab-intro-head">
         <p class="rs-kicker">Hi, I'm Bijun</p>
         <p class="ab-lead">A mom, a solopreneur, a former Amazon UX / visual designer, and a curious explorer of the world and the mind.</p>
+      </div>
+      <div class="ab-intro-body">
         <p>I've spent the last ten years designing digital products, from IMDb's first interactive ad experience to travel and maps search at Bing. In 2023 I started BBYAN, my own home and lifestyle brand, and did everything from product research and sourcing to photography and the online store.</p>
         <p>I love the messy early part of a project, when nobody knows what the thing should be yet. These days most of my ideas get tested by a four-year-old art director and a very opinionated dog.</p>
       </div>
@@ -269,25 +279,7 @@
       <li class="ab-like reveal-up" style="--hc:#ff9a5c"><img src="assets/hero/flower.webp" alt="" draggable="false"><h4>Linen, candles &amp; slow living</h4><p>The things that turned into BBYAN.</p></li>
       <li class="ab-like reveal-up" style="--hc:#9be38a"><img src="assets/hero/clover.webp" alt="" draggable="false"><h4>Exploring new places</h4><p>New cities, new food, new ways of seeing things.</p></li>
     </ul>
-    <h3 class="rs-section reveal-up">Through my lens</h3>
-    <div class="ph-gallery reveal-up" role="region" aria-label="Photography">
-    <!-- To add photos: put them in assets/photos/ and replace each placeholder div with
-         <img class="ph-img" src="assets/photos/01.jpg" alt="Short description" loading="lazy" width="1600" height="1067">
-         (width/height = the photo's real size, so the strip keeps its shape while loading) -->
-    <ul class="ph-strip" id="phStrip">
-      <li class="ph-item"><div class="ph-img ph-ph" style="aspect-ratio:3/2;--pc:#ffe45c">Photo 1</div></li>
-      <li class="ph-item"><div class="ph-img ph-ph" style="aspect-ratio:4/5;--pc:#ff8fe8">Photo 2</div></li>
-      <li class="ph-item"><div class="ph-img ph-ph" style="aspect-ratio:16/9;--pc:#3ed6c6">Photo 3</div></li>
-      <li class="ph-item"><div class="ph-img ph-ph" style="aspect-ratio:1/1;--pc:#b9a7ff">Photo 4</div></li>
-      <li class="ph-item"><div class="ph-img ph-ph" style="aspect-ratio:2/3;--pc:#ff9a5c">Photo 5</div></li>
-      <li class="ph-item"><div class="ph-img ph-ph" style="aspect-ratio:3/2;--pc:#9be38a">Photo 6</div></li>
-      <li class="ph-item"><div class="ph-img ph-ph" style="aspect-ratio:4/5;--pc:#8fd3ff">Photo 7</div></li>
-      <li class="ph-item"><div class="ph-img ph-ph" style="aspect-ratio:16/9;--pc:#ffb3cf">Photo 8</div></li>
-    </ul>
-    <p class="ph-hint">Drag or scroll sideways · click a photo to enlarge</p>
-    </div>
   </section>
-  <div class="ph-box" id="phBox" hidden><button class="ph-close" aria-label="Close">×</button><img alt=""></div>
 
   <section class="process" id="process">
     <div class="section-label reveal-up"><span>03</span> How I work</div>
@@ -348,9 +340,9 @@
   </div>
 </div>
 
-<script src="js/main.js?v=20261210k"></script>
-<script src="js/stickers.js?v=20261210k" defer></script>
-<script src="js/screen.js?v=20261210k" defer></script>
-<script src="js/topnav.js?v=20261210k" defer></script>
+<script src="js/main.js?v=20261210l"></script>
+<script src="js/stickers.js?v=20261210l" defer></script>
+<script src="js/screen.js?v=20261210l" defer></script>
+<script src="js/topnav.js?v=20261210l" defer></script>
 </body>
 </html>

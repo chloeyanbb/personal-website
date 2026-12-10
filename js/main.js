@@ -306,23 +306,32 @@ if (!location.hash) window.scrollTo(0, 0);
   });
 })();
 
-/* ---------- About: photo strip (drag to scroll + lightbox) ---------- */
+/* ---------- About: full-width photo slideshow ---------- */
 (() => {
-  const strip = document.getElementById('phStrip'); const box = document.getElementById('phBox');
-  if (!strip) return;
+  const show = document.getElementById('abShow'); if (!show) return;
   const setVw = () => document.documentElement.style.setProperty('--vw', document.documentElement.clientWidth + 'px');
   setVw(); addEventListener('resize', setVw);
-  let down = false, sx = 0, sl = 0, moved = 0;
-  strip.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; moved = 0; sx = e.clientX; sl = strip.scrollLeft; });
-  addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - sx; moved = Math.max(moved, Math.abs(dx)); if (moved > 4) strip.classList.add('dragging'); strip.scrollLeft = sl - dx; });
-  addEventListener('pointerup', () => { if (!down) return; down = false; setTimeout(() => strip.classList.remove('dragging'), 0); });
-  if (!box) return;
-  const big = box.querySelector('img');
-  const close = () => { box.hidden = true; big.removeAttribute('src'); };
-  strip.addEventListener('click', e => {
-    const img = e.target.closest('img.ph-img'); if (!img || moved > 4) return;
-    big.src = img.currentSrc || img.src; big.alt = img.alt; box.hidden = false; box.querySelector('.ph-close').focus();
-  });
-  box.addEventListener('click', close);
-  addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hidden) close(); });
+  const slides = [...show.querySelectorAll('.ab-slide')]; const dotsWrap = show.querySelector('.ab-dots');
+  if (slides.length < 2) { show.querySelectorAll('.ab-nav,.ab-dots').forEach(e => e.remove()); return; }
+  dotsWrap.innerHTML = slides.map((_, i) => `<button class="ab-dot" aria-label="Photo ${i + 1}"></button>`).join('');
+  const dots = [...dotsWrap.children];
+  let i = 0, timer = 0, paused = false;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const go = n => {
+    i = (n + slides.length) % slides.length;
+    slides.forEach((s, k) => { s.classList.toggle('is-on', k === i); s.setAttribute('aria-hidden', k !== i); });
+    dots.forEach((d, k) => { d.classList.toggle('is-on', k === i); d.setAttribute('aria-current', k === i); });
+    restart();
+  };
+  const restart = () => { clearTimeout(timer); if (!reduce && !paused) timer = setTimeout(() => go(i + 1), 5000); };
+  show.querySelector('.ab-prev').addEventListener('click', () => go(i - 1));
+  show.querySelector('.ab-next').addEventListener('click', () => go(i + 1));
+  dots.forEach((d, k) => d.addEventListener('click', () => go(k)));
+  show.addEventListener('mouseenter', () => { paused = true; clearTimeout(timer); });
+  show.addEventListener('mouseleave', () => { paused = false; restart(); });
+  let tx = null;
+  show.addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, { passive: true });
+  show.addEventListener('touchend', e => { if (tx == null) return; const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 40) go(i + (dx < 0 ? 1 : -1)); tx = null; });
+  document.addEventListener('visibilitychange', () => document.hidden ? clearTimeout(timer) : restart());
+  go(0);
 })();
