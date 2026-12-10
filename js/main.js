@@ -16,10 +16,9 @@ if (!location.hash) window.scrollTo(0, 0);
       loaderCount.textContent = n + '%';
       loader.style.setProperty('--p', n / 100);            // drives the car along the road
       if (n < 100) requestAnimationFrame(() => setTimeout(step, 70));
-      else setTimeout(() => {
-        loader.classList.add('exit');                         // car drives off the right edge
-        setTimeout(() => { loader.classList.add('done'); document.documentElement.classList.add('is-loaded'); }, 500);
-      }, 350);
+      else setTimeout(() => {                                 // at 100% the car has just left the right edge
+        loader.classList.add('done'); document.documentElement.classList.add('is-loaded');
+      }, 400);
     };
     step();
   } else {
