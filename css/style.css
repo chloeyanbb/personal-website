@@ -867,12 +867,12 @@ body:has(.hero.scene-only) .nav:not(.scrolled) .nav-burger span{background:#fff;
 .work .work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
 .work .work-card{grid-column:auto;margin:0;rotate:0deg;
   display:flex;flex-direction:column;align-items:flex-start;gap:0;
-  background:#fff;border:1px solid #0b0b0b;padding:clamp(22px,2.6vw,42px);min-height:100%;
+  background:#fff;border:1px solid #0b0b0b;padding:clamp(20px,2vw,32px);min-height:100%;
   box-shadow:0 0 0 #0b0b0b;transition:opacity .9s var(--ease),transform .9s var(--ease),background-color .25s ease,box-shadow .25s ease,translate .25s ease;}
 .work .work-card:hover,.work .work-card:focus-visible{background:var(--hc,#ff8fe8);translate:none;box-shadow:6.4px 6.4px 0 #0b0b0b;}
 .work .work-card:focus-visible{outline:none;}
 .work .work-card.reveal-up.in{transform:none;}
-.work .work-visual{width:100%;max-width:440px;aspect-ratio:4/3;border-radius:0;border:1px solid #0b0b0b;transform:none !important;}
+.work .work-visual{width:100%;max-width:440px;aspect-ratio:16/9;border-radius:0;border:1px solid #0b0b0b;transform:none !important;}
 .pg-4{background:linear-gradient(135deg,#6a5cff,#c9b8ff);}
 .pg-5{background:linear-gradient(135deg,#ff6a3d,#ffd1a6);}
 .pg-6{background:linear-gradient(135deg,#1f8a5b,#b6f2a2);}
