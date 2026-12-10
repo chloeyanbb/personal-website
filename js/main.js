@@ -14,8 +14,12 @@ if (!location.hash) window.scrollTo(0, 0);
       n += Math.ceil(Math.random() * 18);
       if (n >= 100) n = 100;
       loaderCount.textContent = n + '%';
-      if (n < 100) requestAnimationFrame(() => setTimeout(step, 40));
-      else setTimeout(() => { loader.classList.add('done'); document.documentElement.classList.add('is-loaded'); }, 250);
+      loader.style.setProperty('--p', n / 100);            // drives the car along the road
+      if (n < 100) requestAnimationFrame(() => setTimeout(step, 70));
+      else setTimeout(() => {
+        loader.classList.add('exit');                         // car drives off the right edge
+        setTimeout(() => { loader.classList.add('done'); document.documentElement.classList.add('is-loaded'); }, 500);
+      }, 350);
     };
     step();
   } else {
