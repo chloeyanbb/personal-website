@@ -305,3 +305,24 @@ if (!location.hash) window.scrollTo(0, 0);
     if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
   });
 })();
+
+/* ---------- About: photo strip (drag to scroll + lightbox) ---------- */
+(() => {
+  const strip = document.getElementById('phStrip'); const box = document.getElementById('phBox');
+  if (!strip) return;
+  const setVw = () => document.documentElement.style.setProperty('--vw', document.documentElement.clientWidth + 'px');
+  setVw(); addEventListener('resize', setVw);
+  let down = false, sx = 0, sl = 0, moved = 0;
+  strip.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; moved = 0; sx = e.clientX; sl = strip.scrollLeft; });
+  addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - sx; moved = Math.max(moved, Math.abs(dx)); if (moved > 4) strip.classList.add('dragging'); strip.scrollLeft = sl - dx; });
+  addEventListener('pointerup', () => { if (!down) return; down = false; setTimeout(() => strip.classList.remove('dragging'), 0); });
+  if (!box) return;
+  const big = box.querySelector('img');
+  const close = () => { box.hidden = true; big.removeAttribute('src'); };
+  strip.addEventListener('click', e => {
+    const img = e.target.closest('img.ph-img'); if (!img || moved > 4) return;
+    big.src = img.currentSrc || img.src; big.alt = img.alt; box.hidden = false; box.querySelector('.ph-close').focus();
+  });
+  box.addEventListener('click', close);
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hidden) close(); });
+})();
