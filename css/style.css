@@ -1131,3 +1131,7 @@ input,textarea,[contenteditable]{cursor:text;}
   .hx-box-frame{aspect-ratio:1/1;display:flex;}
   .hx-box-inner{flex:1;display:flex;flex-direction:column;justify-content:center;}
 }
+
+/* portfolio grid: full width */
+.work{padding-left:clamp(16px,2vw,32px);padding-right:clamp(16px,2vw,32px);}
+.work .work-visual{max-width:none;}
